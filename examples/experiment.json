@@ -1,0 +1,5 @@
+{
+  "alpha": 0.05,
+  "a": { "delivered": 10000, "conversions": 200 },
+  "b": { "delivered": 10000, "conversions": 250 }
+}
