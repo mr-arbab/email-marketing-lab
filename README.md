@@ -4,6 +4,8 @@
 
 Four modules: **Campaign Inspector**, **A/B Testing Lab**, **Revenue Simulator**, **Deliverability Readiness** checklist. One deterministic engine (`docs/core.mjs`) powers both the CLI and the static browser app (`docs/`, GitHub Pages ready).
 
+[Online lab](https://mr-arbab.github.io/email-marketing-lab/) · [Agent Skill](https://github.com/mr-arbab/email-marketing-lab/blob/main/skills/email-marketing-lab/SKILL.md) · [PhynixClub Explore resource](https://joinphynixclub.com/explore/p/7fe3d7f2-ffd3-4b2d-bcda-6d8644fb158b)
+
 ## Quick start (Node.js 20+)
 
 ```sh
@@ -43,4 +45,3 @@ No network access, backend, database, storage, cookies, analytics, or external s
 - Consent and checklist items are self-declared and cannot be verified. No DNS lookups are made.
 - A significant A/B result is not a guaranteed winner. Repeated looks, early stopping, many variants, and small samples inflate false positives. Assumes random assignment and independent recipients.
 - Revenue results are forecasts from your assumptions, not observations. Margin, returns, and attribution are simplified.
-- Real-browser verification of the web app is pending (tests cover the engine, CLI, and static assets only).

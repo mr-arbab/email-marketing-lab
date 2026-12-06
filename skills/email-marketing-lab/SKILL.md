@@ -27,3 +27,7 @@ Input is a small JSON file; copy the matching file in `examples/`.
 
 ## Output
 Summarize the verdict, list findings with evidence and recommendations, and state limitations.
+
+## Links
+
+[Repository](https://github.com/mr-arbab/email-marketing-lab) · [Online lab](https://mr-arbab.github.io/email-marketing-lab/) · [PhynixClub Explore resource](https://joinphynixclub.com/explore/p/7fe3d7f2-ffd3-4b2d-bcda-6d8644fb158b)

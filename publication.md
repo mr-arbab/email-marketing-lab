@@ -1,7 +1,5 @@
 # Stop Declaring A/B Winners Too Early: A Practical Pre-Send Routine for Email Teams
 
-*Draft for PhynixClub Explore. Tagline: Build better campaigns, not more spam.*
-
 Most email teams lose money in two quiet ways: they send campaigns with fixable basics wrong, and they act on A/B results that are mostly noise. Email Marketing Lab is a free, offline toolkit that targets both. It runs in your browser or from the command line, and nothing is uploaded.
 
 ## 1. Inspect before you send
@@ -36,7 +34,7 @@ Assume 20,000 delivered, 2.5% CTR, 4% click-to-purchase, $60 AOV, 55% margin, $4
 | ROI | 65% |
 | Break-even conversion | 2.42% |
 
-The useful number is break-even: this campaign survives if click-to-purchase stays above about 2.4%. Swap in measured results after sending and compare them with the forecast.
+Break-even shows the required click-to-purchase rate. The forecast covers campaign cost if click-to-purchase stays above about 2.4%. Swap in measured results after sending and compare them with the forecast.
 
 ## 4. Confirm the plumbing
 
@@ -44,6 +42,12 @@ The readiness checklist covers permission, SPF, DKIM, DMARC, sender identity, un
 
 ## Try it
 
-Repository and live lab links will be added after publication. Run locally: `node bin/email-lab.mjs inspect examples/campaign.json`.
+Run locally: `node bin/email-lab.mjs inspect examples/campaign.json`.
 
 *Limits: heuristic findings, self-declared consent, forecasts from assumptions. Use the lab to prepare, not to certify.*
+
+https://github.com/mr-arbab/email-marketing-lab
+https://mr-arbab.github.io/email-marketing-lab/
+https://github.com/mr-arbab/email-marketing-lab/blob/main/skills/email-marketing-lab/SKILL.md
+
+[Published PhynixClub resource](https://joinphynixclub.com/explore/p/7fe3d7f2-ffd3-4b2d-bcda-6d8644fb158b)
